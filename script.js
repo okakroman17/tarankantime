@@ -4,8 +4,8 @@ const SERVER = {
   bedrockPort: 19132,
 };
 
-// DonationAlerts page, for example "https://www.donationalerts.com/r/username".
-const DONATE_URL = "";
+// DonationAlerts page.
+const DONATE_URL = "https://www.donationalerts.com/r/tarakantime";
 const DONATE_NOTE = "В комментарии к платежу укажи свой игровой ник — зачислим вручную в течение 10 минут.";
 
 const $ = (sel, root = document) => root.querySelector(sel);
