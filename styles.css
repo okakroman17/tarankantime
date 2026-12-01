@@ -79,6 +79,12 @@ code { font-family: "JetBrains Mono", "Consolas", monospace; }
 }
 
 .brand { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
+.brand__logo {
+  height: 46px;
+  width: auto;
+  mix-blend-mode: screen;
+  filter: saturate(1.1) drop-shadow(0 0 10px rgba(168, 85, 247, 0.25));
+}
 .brand__text, .footer__brand span {
   font-family: var(--pixel);
   font-size: 15px;
@@ -647,6 +653,7 @@ code { font-family: "JetBrains Mono", "Consolas", monospace; }
   .hero__actions .btn { width: 100%; }
   .donate { padding: 22px; }
   .donate__packs { grid-template-columns: 1fr; }
+  .brand__logo { height: 38px; }
   .rank:hover { transform: none; }
 }
 
