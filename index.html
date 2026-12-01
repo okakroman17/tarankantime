@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TarakanTime — свой мир Minecraft</title>
+  <meta name="description" content="TarakanTime — Java + Bedrock сервер Minecraft с собственными сферами, талисманами, картой и магазином.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="TarakanTime — на главную">
+      <img src="assets/logo.svg" alt="" width="42" height="42">
+      <span class="brand__text">TARAKAN<em>TIME</em></span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#features">Механики</a>
+      <a href="#world">Мир</a>
+      <a href="#shop">Магазин</a>
+      <a href="#rules">Правила</a>
+      <a href="#start">Как начать</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="btn btn--ghost nav__cta" href="#start">Играть</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero__badge"><span class="dot"></span> Java + Bedrock · 1.21.11</div>
+      <h1 class="hero__title">TARAKAN<span>TIME</span></h1>
+      <p class="hero__lead">
+        Свой мир, свои правила и своё время. Собирай сферы стихий,
+        носи талисманы, строй базу и торгуй в собственном магазине.
+      </p>
+
+      <div class="ip-card">
+        <div class="ip-card__tabs" role="tablist" aria-label="Платформа">
+          <button class="ip-tab is-active" data-mode="java" role="tab" aria-selected="true">Java</button>
+          <button class="ip-tab" data-mode="bedrock" role="tab" aria-selected="false">Bedrock</button>
+        </div>
+        <div class="ip-card__row">
+          <code id="serverIp">play.tarankantima.pro</code>
+          <button class="btn btn--small" id="copyIp">Копировать</button>
+        </div>
+        <div class="ip-card__meta">
+          <span class="status" id="status"><span class="status__dot"></span> Проверяем сервер…</span>
+          <span id="portHint">порт 25565</span>
+        </div>
+      </div>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#start">Как начать играть</a>
+        <a class="btn btn--ghost" href="#shop">Открыть магазин</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><b id="statOnline">—</b><span>игроков онлайн</span></div>
+        <div class="stat"><b>2</b><span>платформы</span></div>
+        <div class="stat"><b>8</b><span>сфер и талисманов</span></div>
+        <div class="stat"><b>24/7</b><span>после запуска</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section__head">
+        <span class="kicker">Механики</span>
+        <h2>Всё своё, ничего чужого</h2>
+        <p>Мы не копируем чужие серверы. Механики, карта, магазин и баланс — авторские.</p>
+      </div>
+      <div class="cards">
+        <article class="card card--wide">
+          <div class="card__icon">🔥</div>
+          <h3>Сферы стихий</h3>
+          <p>Огонь, лёд, воздух и земля. Пассивный эффект и активная способность с кулдауном. Крафт и квесты.</p>
+          <span class="tag">4 стихии</span>
+        </article>
+        <article class="card">
+          <div class="card__icon">🜂</div>
+          <h3>Талисманы</h3>
+          <p>Аксессуары с пассивными бонусами. Падают с боссов, выдаются за задания и продаются в /shop за кристаллы.</p>
+          <span class="tag">без pay-to-win</span>
+        </article>
+        <article class="card">
+          <div class="card__icon">🗺️</div>
+          <h3>Своя карта</h3>
+          <p>Хаб, арены и жилые зоны. Мир расширяется вместе с игроками, без чужих скачанных карт.</p>
+          <span class="tag">в разработке</span>
+        </article>
+        <article class="card">
+          <div class="card__icon">🪙</div>
+          <h3>Магазин</h3>
+          <p>Внутренняя валюта «тараканы». Зарабатывай за игру и трать на сферы, талисманы и косметику.</p>
+          <span class="tag">игровая валюта</span>
+        </article>
+        <article class="card">
+          <div class="card__icon">🎁</div>
+          <h3>Донат</h3>
+          <p>Только косметика и ранги. Никаких преимуществ в бою — честно по отношению к игрокам и EULA.</p>
+          <span class="tag">скоро</span>
+        </article>
+        <article class="card">
+          <div class="card__icon">📱</div>
+          <h3>Кросс-плей</h3>
+          <p>Заходи с ПК или телефона: Java и Bedrock играют вместе через Geyser и Floodgate.</p>
+          <span class="tag">Java + Bedrock</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section world" id="world">
+      <div class="world__copy">
+        <span class="kicker">Мир</span>
+        <h2>Карта, которую строим мы</h2>
+        <p>
+          Стартовый хаб, несколько биомов, арена для ивентов и зона для городов.
+          Никаких чужих карт и слитых баз — только наш ландшафт и наши постройки.
+        </p>
+        <ul class="checklist">
+          <li>Собственный спавн и хаб</li>
+          <li>Арены для PvP и ивентов</li>
+          <li>Зоны под города игроков</li>
+          <li>Расширение по мере роста онлайна</li>
+        </ul>
+        <a class="btn btn--ghost" href="#start">Зайти в мир</a>
+      </div>
+      <div class="world__map" aria-hidden="true">
+        <div class="map-grid"></div>
+        <div class="map-pin map-pin--one"></div>
+        <div class="map-pin map-pin--two"></div>
+        <div class="map-pin map-pin--three"></div>
+        <div class="map-label">TARAKAN TIME · WORLD 01</div>
+      </div>
+    </section>
+
+    <section class="section" id="shop">
+      <div class="section__head">
+        <span class="kicker">Магазин</span>
+        <h2>Сферы и талисманы за кристаллы</h2>
+        <p>Кристаллы — донат-валюта. Тараканы зарабатываются игрой, кристаллы покупаются в магазине сервера.</p>
+      </div>
+      <div class="shop-grid">
+        <article class="shop-card">
+          <div class="shop-card__art shop-card__art--fire">🔥</div>
+          <h3>Сфера Огня</h3>
+          <p>Поджигает цель и даёт сопротивление огню.</p>
+          <div class="shop-card__bottom"><span class="price">25 💎</span><button class="btn btn--small buy" data-item="Сфера Огня">Купить</button></div>
+        </article>
+        <article class="shop-card">
+          <div class="shop-card__art shop-card__art--ice">❄️</div>
+          <h3>Сфера Льда</h3>
+          <p>Замедляет врагов и даёт иммунитет к замерзанию.</p>
+          <div class="shop-card__bottom"><span class="price">25 💎</span><button class="btn btn--small buy" data-item="Сфера Льда">Купить</button></div>
+        </article>
+        <article class="shop-card">
+          <div class="shop-card__art shop-card__art--guard">🛡️</div>
+          <h3>Талисман Стража</h3>
+          <p>Пассивно снижает входящий урон.</p>
+          <div class="shop-card__bottom"><span class="price">45 💎</span><button class="btn btn--small buy" data-item="Талисман Стража">Купить</button></div>
+        </article>
+        <article class="shop-card">
+          <div class="shop-card__art shop-card__art--speed">⚡</div>
+          <h3>Талисман Скорости</h3>
+          <p>Ускоряет передвижение и прыжок.</p>
+          <div class="shop-card__bottom"><span class="price">35 💎</span><button class="btn btn--small buy" data-item="Талисман Скорости">Купить</button></div>
+        </article>
+      </div>
+
+      <div class="donate">
+        <div class="donate__copy">
+          <span class="kicker">Донат</span>
+          <h3>Поддержи проект — получи кристаллы</h3>
+          <p>Кристаллы — донат-валюта сервера. На них покупаются сферы и талисманы в /shop. Оплата картой или СБП через DonationAlerts. В комментарии укажи свой ник — зачислим вручную в течение 10 минут.</p>
+          <div class="donate__packs" aria-label="Наборы кристаллов">
+            <button class="pack" data-crystals="50" data-price="99"><b>50 💎</b><span>99 ₽</span></button>
+            <button class="pack pack--hot" data-crystals="150" data-price="249"><b>150 💎</b><span>249 ₽</span></button>
+            <button class="pack" data-crystals="400" data-price="599"><b>400 💎</b><span>599 ₽</span></button>
+          </div>
+        </div>
+        <div class="donate__ranks">
+          <button class="rank" data-item="Ранг Таракан"><b>Таракан</b><span>99 ₽</span><small>префикс + цвет чата</small></button>
+          <button class="rank rank--hot" data-item="Ранг Мега-Таракан"><b>Мега-Таракан</b><span>299 ₽</span><small>+ частицы и /hat</small></button>
+          <button class="rank" data-item="Ранг Хранитель Времени"><b>Хранитель Времени</b><span>599 ₽</span><small>вся косметика</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rules">
+      <div class="section__head">
+        <span class="kicker">Правила</span>
+        <h2>Коротко и по делу</h2>
+      </div>
+      <div class="rules">
+        <details open>
+          <summary>1. Без читов и дюпов</summary>
+          <p>X-ray, killaura, автокликеры, дюп предметов и багоюз запрещены. Наказание — бан без возврата вещей.</p>
+        </details>
+        <details>
+          <summary>2. Уважай игроков и админов</summary>
+          <p>Без травли, угроз, доксинга и спама. Конфликты решаем в игре или в поддержке.</p>
+        </details>
+        <details>
+          <summary>3. Никакой рекламы</summary>
+          <p>Ссылки на другие серверы, продажа аккаунтов и попытки увести игроков запрещены.</p>
+        </details>
+        <details>
+          <summary>4. Донат — только косметика</summary>
+          <p>Мы не продаём преимущества в бою. Ранги дают внешний вид и удобство, но не силу.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section start" id="start">
+      <div class="section__head">
+        <span class="kicker">Старт</span>
+        <h2>Как зайти</h2>
+        <p>Сервер поддерживает Java и Bedrock. Выбери свою платформу.</p>
+      </div>
+      <div class="start-grid">
+        <article class="start-card">
+          <div class="start-card__top"><span class="platform">Java</span><span class="version">1.21.11</span></div>
+          <ol>
+            <li>Открой Minecraft Java Edition.</li>
+            <li>«Сетевая игра» → «Добавить сервер».</li>
+            <li>Адрес: <code>play.tarankantima.pro</code></li>
+            <li>Подключись и забери стартовый набор.</li>
+          </ol>
+          <button class="btn btn--small copy-address" data-address="play.tarankantima.pro">Скопировать IP</button>
+        </article>
+        <article class="start-card">
+          <div class="start-card__top"><span class="platform">Bedrock</span><span class="version">телефон / консоль</span></div>
+          <ol>
+            <li>Открой Minecraft Bedrock Edition.</li>
+            <li>«Играть» → «Серверы» → «Добавить сервер».</li>
+            <li>Адрес: <code>play.tarankantima.pro</code>, порт <code>19132</code></li>
+            <li>Сохрани и подключайся.</li>
+          </ol>
+          <button class="btn btn--small copy-address" data-address="play.tarankantima.pro:19132">Скопировать адрес</button>
+        </article>
+      </div>
+      <p class="start__note">Если сервер ещё не запущен — статус сверху покажет «офлайн». Мы включим его после сборки мира и плагинов.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <img src="assets/logo.svg" alt="" width="34" height="34">
+      <span>TARAKAN<em>TIME</em></span>
+    </div>
+    <p>Свой мир. Свои правила. Своё время.</p>
+    <div class="footer__links">
+      <a href="#shop">Магазин</a>
+      <a href="#rules">Правила</a>
+      <a href="#start">Как начать</a>
+    </div>
+    <small>© 2026 TarakanTime. Не связан с Mojang или Microsoft.</small>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" id="modalClose" aria-label="Закрыть">×</button>
+      <h3 id="modalTitle">Скоро</h3>
+      <p id="modalText">Эта функция появится после запуска сервера.</p>
+      <div class="modal__actions">
+        <a class="btn btn--primary" id="modalAction" href="#" target="_blank" rel="noopener" hidden>Перейти к оплате</a>
+        <button class="btn btn--ghost" id="modalOk">Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
