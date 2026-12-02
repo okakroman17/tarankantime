@@ -1,5 +1,5 @@
 const SERVER = {
-  host: "play.tarankantima.pro",
+  host: "play.tarakantime.pro",
   javaPort: 25565,
   bedrockPort: 19132,
 };

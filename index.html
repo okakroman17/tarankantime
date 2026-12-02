@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TarakanMC — свой мир Minecraft</title>
-  <meta name="description" content="TarakanMC — Java + Bedrock сервер Minecraft с собственными сферами, талисманами, картой и магазином.">
-  <meta property="og:title" content="TarakanMC — свой мир Minecraft">
+  <title>TarakanTime — свой мир Minecraft</title>
+  <meta name="description" content="TarakanTime — Java + Bedrock сервер Minecraft с собственными сферами, талисманами, картой и магазином.">
+  <meta property="og:title" content="TarakanTime — свой мир Minecraft">
   <meta property="og:description" content="Java + Bedrock сервер с собственными сферами, талисманами, картой и магазином.">
-  <meta property="og:image" content="https://okakroman17.github.io/tarankantime/assets/server-bg.jpg">
+  <meta property="og:image" content="https://okakroman17.github.io/tarankantime/assets/hero-time.jpg">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/icon.jpg" type="image/png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 </head>
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
@@ -21,8 +21,8 @@
   <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
 
   <header class="nav">
-    <a class="brand" href="#top" aria-label="TarakanMC — на главную">
-      <img class="brand__logo" src="assets/logo-mc.jpg" alt="TarakanMC" width="1080" height="340">
+    <a class="brand" href="#top" aria-label="TarakanTime — на главную">
+      <span class="brand__logo-text">TARAKANTIME</span>
     </a>
     <nav class="nav__links" id="navLinks">
       <a href="#features">Механики</a>
@@ -40,7 +40,7 @@
   <main id="top">
     <section class="hero">
       <div class="hero__badge"><span class="dot"></span> Java + Bedrock · 1.21.11</div>
-      <h1 class="hero__title"><img src="assets/server-bg.jpg" alt="TARAKANMC" width="1280" height="768"></h1>
+      <h1 class="hero__title"><img src="assets/hero-time.jpg" alt="TARAKANTIME" width="1280" height="720"></h1>
       <p class="hero__lead">
         Свой мир, свои правила и своё время. Собирай сферы стихий,
         носи талисманы, строй базу и торгуй в собственном магазине.
@@ -52,7 +52,7 @@
           <button class="ip-tab" data-mode="bedrock" role="tab" aria-selected="false">Bedrock</button>
         </div>
         <div class="ip-card__row">
-          <code id="serverIp">play.tarankantima.pro</code>
+          <code id="serverIp">play.tarakantime.pro</code>
           <button class="btn btn--small" id="copyIp">Копировать</button>
         </div>
         <div class="ip-card__meta">
@@ -141,7 +141,7 @@
         <div class="map-pin map-pin--one"></div>
         <div class="map-pin map-pin--two"></div>
         <div class="map-pin map-pin--three"></div>
-        <div class="map-label">TARAKANMC · WORLD 01</div>
+        <div class="map-label">TARAKANTIME · WORLD 01</div>
       </div>
     </section>
 
@@ -234,20 +234,20 @@
           <ol>
             <li>Открой Minecraft Java Edition.</li>
             <li>«Сетевая игра» → «Добавить сервер».</li>
-            <li>Адрес: <code>play.tarankantima.pro</code></li>
+            <li>Адрес: <code>play.tarakantime.pro</code></li>
             <li>Подключись и забери стартовый набор.</li>
           </ol>
-          <button class="btn btn--small copy-address" data-address="play.tarankantima.pro">Скопировать IP</button>
+          <button class="btn btn--small copy-address" data-address="play.tarakantime.pro">Скопировать IP</button>
         </article>
         <article class="start-card">
           <div class="start-card__top"><span class="platform">Bedrock</span><span class="version">телефон / консоль</span></div>
           <ol>
             <li>Открой Minecraft Bedrock Edition.</li>
             <li>«Играть» → «Серверы» → «Добавить сервер».</li>
-            <li>Адрес: <code>play.tarankantima.pro</code>, порт <code>19132</code></li>
+            <li>Адрес: <code>play.tarakantime.pro</code>, порт <code>19132</code></li>
             <li>Сохрани и подключайся.</li>
           </ol>
-          <button class="btn btn--small copy-address" data-address="play.tarankantima.pro:19132">Скопировать адрес</button>
+          <button class="btn btn--small copy-address" data-address="play.tarakantime.pro:19132">Скопировать адрес</button>
         </article>
       </div>
       <p class="start__note">Если сервер ещё не запущен — статус сверху покажет «офлайн». Мы включим его после сборки мира и плагинов.</p>
@@ -256,8 +256,8 @@
 
   <footer class="footer">
     <div class="footer__brand">
-      <img src="assets/icon.jpg" alt="" width="34" height="34">
-      <span>TARAKAN<em>MC</em></span>
+      <img src="assets/favicon.svg" alt="" width="34" height="34">
+      <span>TARAKANTIME</span>
     </div>
     <p>Свой мир. Свои правила. Своё время.</p>
     <div class="footer__links">
@@ -265,7 +265,7 @@
       <a href="#rules">Правила</a>
       <a href="#start">Как начать</a>
     </div>
-    <small>© 2026 TarakanMC. Не связан с Mojang или Microsoft.</small>
+    <small>© 2026 TarakanTime. Не связан с Mojang или Microsoft.</small>
   </footer>
 
   <div class="modal" id="modal" aria-hidden="true">

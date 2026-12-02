@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b0729"/>
+      <stop offset=".55" stop-color="#2a0620"/>
+      <stop offset="1" stop-color="#4a0b16"/>
+    </linearGradient>
+    <linearGradient id="face" x1="32" y1="12" x2="32" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset=".6" stop-color="#f3ecff"/>
+      <stop offset="1" stop-color="#cbb9e6"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M10 12H54V23H37V54H27V23H10Z" fill="url(#face)" stroke="#7c3aed" stroke-width="5" stroke-linejoin="round" paint-order="stroke" filter="url(#glow)"/>
+  <path d="M15 18H49" stroke="#ff2d55" stroke-width="2" opacity=".85"/>
+  <path d="M5 41L9 39" stroke="#ff9d5c" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <path d="M59 22L55 24" stroke="#c084fc" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+</svg>
